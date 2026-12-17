@@ -1,0 +1,56 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+def local = new Properties()
+def props = rootProject.file('local.properties')
+if (props.exists()) props.withInputStream { local.load(it) }
+
+def qaBuild = providers.gradleProperty('shiwuTest').getOrElse('0') == '1'
+def amapProperty = qaBuild ? 'AMAP_ANDROID_QA_KEY' : 'AMAP_ANDROID_KEY'
+def amapMode = providers.gradleProperty('shiwuAmap').getOrElse('optional')
+def amapKeyValue = amapMode == 'disabled' ? '' : (System.getenv(amapProperty) ?: local.getProperty(amapProperty, '')).trim()
+android {
+    if (!amapKeyValue) {
+        packaging { jniLibs.excludes += ['**/*.so'] }
+    }
+    namespace 'cn.shiwu.mall'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'cn.shiwu.mall'
+        def publicBuild = providers.gradleProperty('shiwuPublic').getOrElse('0') == '1'
+        def api = providers.gradleProperty('shiwuApi').getOrElse('http://10.0.2.2:8787/api/')
+        if (publicBuild && !(api ==~ /https:\/\/[a-zA-Z0-9.-]+\/api\//)) {
+            throw new GradleException('The public APK requires an HTTPS API on a dedicated hostname.')
+        }
+        def isQa = qaBuild
+        if (isQa) applicationIdSuffix '.qa'
+        def key = amapKeyValue
+        buildConfigField 'boolean', 'HAS_AMAP', key ? 'true' : 'false'
+        manifestPlaceholders = [amapKey: key, appTitle: isQa ? '拾物测试' : '拾物', cleartextAllowed: !publicBuild]
+        minSdk 26
+        targetSdk 35
+        versionCode 9
+        versionName '1.7'
+        buildConfigField 'String', 'API', '"'+api+'"'
+        buildConfigField 'boolean', 'PUBLIC_ACCESS', publicBuild.toString()
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+if (amapMode == 'required' && !amapKeyValue) {
+    throw new GradleException("Set ${amapProperty} in local.properties or the environment before building the AMap device APK.")
+}
+if (amapKeyValue && !(amapKeyValue ==~ /[a-zA-Z0-9]{32}/)) {
+    throw new GradleException("Invalid ${amapProperty} format. Use the Android platform SDK Key from AMap.")
+}
+
+dependencies {
+    def amapVersion = '11.3.100_loc11.3.101_sea9.8.1'
+    def offline = file("libs/3dmap-location-search-${amapVersion}.jar")
+    if(offline.exists()) implementation files(offline)
+    else implementation "com.amap.api:3dmap-location-search:${amapVersion}"
+}

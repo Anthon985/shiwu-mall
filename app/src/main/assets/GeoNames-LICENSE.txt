@@ -1,0 +1,6 @@
+Nearby place suggestions and schematic point layer
+Data © GeoNames contributors, https://www.geonames.org/
+China extract, https://download.geonames.org/export/dump/CN.zip
+Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes by Shiwu: subset, Chinese name selection, aggregation by administrative codes, rounded coordinates.
+Not for boundary determination. Verify delivery details with the recipient.

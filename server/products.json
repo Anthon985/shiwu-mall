@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p1",
+    "category": "数码",
+    "name": "轻音无线头戴耳机",
+    "subtitle": "沉浸聆听，轻装出发",
+    "price": 29900,
+    "image": "headphones",
+    "description": "柔软耳罩贴合双耳，简洁的无线设计，让通勤和专注时刻多一份自在。",
+    "material": "轻量机身 / 亲肤耳罩"
+  },
+  {
+    "id": "p2",
+    "category": "桌面",
+    "name": "留白桌面键盘",
+    "subtitle": "把灵感，敲进日常",
+    "price": 19900,
+    "image": "keyboard",
+    "description": "简约布局，为桌面留出更多空间。陪你写下每一行代码与想法，让输入成为自然流畅的日常。",
+    "material": "简约配列 / 单只装"
+  },
+  {
+    "id": "p3",
+    "category": "随行",
+    "name": "城市轻旅双肩包",
+    "subtitle": "带上日常，走得更远",
+    "price": 15900,
+    "image": "backpack",
+    "description": "日常随身物品妥帖收纳，兼顾上课与短途出行。宽肩带设计，背起一天的轻松。",
+    "material": "织物面料 / 日常容量"
+  },
+  {
+    "id": "p4",
+    "category": "桌面",
+    "name": "日常陶瓷杯",
+    "subtitle": "一杯温热，慢一点也好",
+    "price": 3990,
+    "image": "cup",
+    "description": "握感舒适的日用杯型，适合咖啡、茶和一杯温水。给忙碌的书桌留一个温暖的位置。",
+    "material": "陶瓷 / 单只装"
+  },
+  {
+    "id": "p5",
+    "category": "桌面",
+    "name": "暖光阅读台灯",
+    "subtitle": "留一盏灯给自己",
+    "price": 12900,
+    "image": "lamp",
+    "description": "简洁的灯身融入学习角落。柔和的光线照亮书页，也陪伴专注的夜晚。",
+    "material": "桌面照明 / 单盏装"
+  },
+  {
+    "id": "p6",
+    "category": "随行",
+    "name": "灵感随身笔记本",
+    "subtitle": "记下今天的小小发现",
+    "price": 1990,
+    "image": "notebook",
+    "description": "随手记录待办、课堂笔记与突然出现的灵感。轻便纸本，陪你整理生活的次序。",
+    "material": "纸质 / 单本装"
+  },
+  {
+    "id": "p7",
+    "category": "数码",
+    "name": "方寸蓝牙音箱",
+    "subtitle": "让音乐填满小空间",
+    "price": 8900,
+    "image": "speaker",
+    "description": "适合日常桌面使用的小音箱。打开一首喜欢的歌，让学习与休息都拥有自己的节奏。",
+    "material": "蓝牙连接 / 单只装"
+  },
+  {
+    "id": "p8",
+    "category": "数码",
+    "name": "时刻随拍相机",
+    "subtitle": "把眼前的好好留下",
+    "price": 129900,
+    "image": "camera",
+    "description": "记录校园的光影、周末的街角和旅途中的风景。用一张照片收藏一个具体的瞬间。",
+    "material": "数码相机 / 单机示意"
+  },
+  {
+    "id": "p9",
+    "category": "随行",
+    "name": "随行饮水瓶",
+    "subtitle": "轻松补水，一路相伴",
+    "price": 4590,
+    "image": "bottle",
+    "description": "日常饮水和运动途中都能随手携带。让好好喝水成为简单、自然的小习惯。",
+    "material": "随行瓶 / 单只装"
+  }
+]

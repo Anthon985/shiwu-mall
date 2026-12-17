@@ -1,0 +1,36 @@
+@font-face{font-display:block;font-family:bootstrap-icons;src:url("./bootstrap-icons.woff2") format("woff2")}
+.bi::before{display:inline-block;font-family:bootstrap-icons!important;font-style:normal;font-weight:normal!important;font-variant:normal;text-transform:none;line-height:1;vertical-align:-.125em;-webkit-font-smoothing:antialiased}
+.bi-house::before { content: "\f425"; }
+.bi-house-fill::before { content: "\f424"; }
+.bi-bag::before { content: "\f179"; }
+.bi-bag-fill::before { content: "\f174"; }
+.bi-person::before { content: "\f4e1"; }
+.bi-person-fill::before { content: "\f4da"; }
+.bi-arrow-left::before { content: "\f12f"; }
+.bi-arrow-right::before { content: "\f138"; }
+.bi-chevron-right::before { content: "\f285"; }
+.bi-plus::before { content: "\f4fe"; }
+.bi-dash::before { content: "\f2ea"; }
+.bi-check-lg::before { content: "\f633"; }
+.bi-check-circle-fill::before { content: "\f26a"; }
+.bi-search::before { content: "\f52a"; }
+.bi-x-lg::before { content: "\f659"; }
+.bi-box-seam::before { content: "\f1c7"; }
+.bi-receipt::before { content: "\f50f"; }
+.bi-grid::before { content: "\f3fc"; }
+.bi-grid-fill::before { content: "\f3fb"; }
+.bi-arrow-up-right::before { content: "\f144"; }
+.bi-arrow-repeat::before { content: "\f130"; }
+.bi-eye::before { content: "\f341"; }
+.bi-eye-slash::before { content: "\f340"; }
+.bi-check2::before { content: "\f272"; }
+.bi-sliders::before { content: "\f56b"; }
+.bi-trash3::before { content: "\f78b"; }
+.bi-geo-alt::before { content: "\f3e8"; }
+.bi-telephone::before { content: "\f5c1"; }
+.bi-person-circle::before { content: "\f4d7"; }
+.bi-heart::before { content: "\f417"; }
+.bi-bookmark::before { content: "\f1a2"; }
+.bi-wifi::before { content: "\f61c"; }
+.bi-battery-full::before { content: "\f186"; }
+.bi-reception-4::before { content: "\f514"; }

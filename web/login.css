@@ -1,0 +1,60 @@
+.signin {
+  display:grid; grid-template-columns:1fr 1fr; min-height:100vh; min-height:100svh; background:white;
+}
+.signin-art {
+  display:flex; flex-direction:column; justify-content:space-between; gap:28px;
+  padding:clamp(32px,4vw,70px);
+  background:linear-gradient(#ffffff55 1px,transparent 1px) 0 0/36px 36px,
+    linear-gradient(90deg,#ffffff55 1px,transparent 1px) 0 0/36px 36px,
+    linear-gradient(145deg,#eff6ff,#d5e3ff 65%,#dcdcff);
+}
+.signin-art .brand {align-self:flex-start}
+.signin-art .brand-title {line-height:1.1}
+.signin-caption {font-size:15px;letter-spacing:.12em;color:#45628c;text-align:center}
+.shop-friends {align-self:center; width:min(100%,540px); --dx:.7; --dy:.15}
+.shop-friends .parcel,.shop-friends .box {transform-origin:270px 390px;transition:transform .42s ease}
+.shop-friends.lean .parcel {transform:skewX(-8deg) scaleY(1.06)}
+.shop-friends.lean .box {transform:skewX(-4deg)}
+.shop-friends.away .parcel,.shop-friends.away .box {transform:skewX(6deg)}
+.shop-friends .gaze {transform:translate(calc(13px * var(--dx)),calc(8px * var(--dy)));transition:transform .2s ease-out}
+.shop-friends .pupils {transform:translate(calc(4px * var(--dx)),calc(4px * var(--dy)));transition:transform .12s}
+.shop-friends.lean {--dy:1!important}
+.shop-friends.away {--dx:-1!important;--dy:-1!important}
+.shop-friends .lids {animation:blink 5s infinite;transform-origin:0 0}
+.shop-friends .box .lids {animation-delay:1.5s}
+.shop-friends.away .lids {animation:none;transform:scaleY(.18)}
+@keyframes blink {0%,93%,100%{transform:scaleY(1)} 96%{transform:scaleY(.1)}}
+.signin-main {display:grid;place-items:center;padding:48px 36px}
+.signin-form {width:min(100%,406px);text-align:center}
+.signin h1 {font-size:34px;line-height:1.35;margin:0 0 10px;font-weight:700}
+.signin-form p {margin:0 0 36px;color:var(--muted);font-size:14px}
+.signin .required-note,.signin .field-marker,.signin .field-error-message[hidden],.signin #login-error:empty {display:none}
+.signin .field {text-align:left;gap:8px;margin:0 0 22px}
+.signin .field>span:first-child {font-size:14px;color:var(--ink);font-weight:600;line-height:22px}
+.signin .field input {height:52px;border:1px solid #ced9ea;border-radius:12px;padding-inline:16px;background:white;font-size:16px}
+.signin input:focus {border-color:var(--blue);outline:3px solid #3569e814;outline-offset:0}
+.signin .field input[aria-invalid=true] {border-color:#bf514d}
+.signin .field .field-error-message {color:#a63832;font-size:13px}
+.signin-password {position:relative}
+.signin .signin-password input {padding-right:56px}
+.show-pass {position:absolute;right:2px;top:32px;height:48px;width:48px;font-size:20px;background:transparent;color:var(--muted);border:0;border-radius:10px}
+.signin #login-error {background:#fff1ef;border-radius:10px;padding:12px;font-size:14px;margin-bottom:18px}
+.signin form:has([aria-invalid=true]) #login-error {display:none}
+.signin .button.primary {width:100%;min-height:52px;border-radius:40px;font-size:16px;font-weight:600;margin-top:6px;transition:background .3s}
+.signin .button .bi {transition:transform .25s}
+.signin .button:hover .bi {transform:translateX(6px)}
+.signin small {display:block;font-size:13px;color:var(--muted);margin-top:26px}
+@media(max-width:840px){
+  .signin {display:block}
+  .signin-art {padding:18px 24px 0;gap:0;background-size:26px 26px,26px 26px,auto}
+  .signin-art .brand-symbol {font-size:18px;width:30px;height:32px}
+  .signin-art .brand-title {font-size:19px}
+  .signin-art .brand-subtitle,.signin-caption {display:none}
+  .shop-friends {height:clamp(108px,21svh,208px);width:100%;margin-top:-8px}
+  .signin-main {padding:28px 24px}
+  .signin h1 {font-size:28px}
+  .signin-form p {font-size:13px;margin-bottom:26px}
+}
+@media(prefers-reduced-motion:reduce){
+  .signin * {animation:none!important;transition:none!important}
+}
